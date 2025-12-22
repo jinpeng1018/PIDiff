@@ -1,4 +1,4 @@
-class InLineAttention(nn.Module):
+class SUBlink(nn.Module):
     def __init__(self, 
                  dim=384, 
                  num_heads=4, 
